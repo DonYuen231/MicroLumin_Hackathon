@@ -1,6 +1,6 @@
 # Recall: Giving Smart Glasses a Memory for People
 
-*Built by Don Yuen at Worn: Smart Glasses Hackathon, NYC, November 20 to 21, 2026.*
+*Built by Don Yuen, Jo Zhu, Morrison, and ET at Worn: Smart Glasses Hackathon, NYC, November 20 to 21, 2026.*
 
 [Build and install](BUILD.md) · [User guide](docs/USER_GUIDE.md) · [API reference](docs/API.md)
 
@@ -90,6 +90,13 @@ A product that recognizes faces and records conversations carries real risk, and
 4. Replace the simulated refresh with links people choose to share.
 5. Move to a commercially licensed face model.
 6. Port the phone hub to iPhone.
+
+## Team
+
+- **Don Yuen**: Backend & phone app; helped shape the idea
+- **Jo Zhu**: Originated the idea, validated user need and market demand, led product direction, and owned the deck, demo, and pitch.
+- **Morrison**: Glasses app & on-device testing
+- **ET**: Supported glasses app development & on-device testing
 
 ## Built with
 
