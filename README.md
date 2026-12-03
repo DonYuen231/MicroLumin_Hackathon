@@ -1,8 +1,8 @@
 # Recall: Giving Smart Glasses a Memory for People
 
-*Built by Don Yuen at Worn: Smart Glasses Hackathon, NYC, November 20 to 21, 2026.*
+*Built by Don Yuen, Jo Zhu, Morrison Chang, and ET at Worn: Smart Glasses Hackathon, NYC, November 20 to 21, 2026.*
 
-[Build and install](BUILD.md) · [User guide](docs/USER_GUIDE.md) · [API reference](docs/API.md)
+[Build and install](BUILD.md) · [User guide](docs/USER_GUIDE.md) · [API reference](docs/API.md) · [Original spec](docs/SPEC.md)
 
 Recall helps you remember the people you meet. It records a conversation on smart glasses, turns it into a private profile on your phone, and brings that profile back the moment you see the person again.
 
@@ -90,6 +90,13 @@ A product that recognizes faces and records conversations carries real risk, and
 4. Replace the simulated refresh with links people choose to share.
 5. Move to a commercially licensed face model.
 6. Port the phone hub to iPhone.
+
+## Team contributions
+
+- **Don Yuen (Technical Lead):** Expanded and developed the concept into a full spec, designed the product, and built the backend, phone app, and glasses app.
+- **Jo Zhu (Product Lead):** Originated the idea, led product direction, validated user need and market demand, created the pitch deck, and led the presentation.
+- **Morrison Chang (SDK & Hardware):** Explored the SDK and helped with Developer Mode on the glasses.
+- **ET (Glasses Engineer):** Supported glasses app development and on-device testing.
 
 ## Built with
 

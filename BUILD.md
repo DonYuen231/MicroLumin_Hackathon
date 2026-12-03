@@ -14,7 +14,7 @@ Built at [Worn: Smart Glasses Hackathon](README.md), NYC, November 20 to 21, 202
 ![Status](https://img.shields.io/badge/status-hackathon%20prototype-orange)
 ![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)
 
-[Project write-up](README.md) · [User guide](docs/USER_GUIDE.md) · [API reference](docs/API.md)
+[Project write-up](README.md) · [User guide](docs/USER_GUIDE.md) · [API reference](docs/API.md) · [Original spec](docs/SPEC.md)
 
 > **Recall records people and processes their faces.** It is a research prototype. Get consent before you record anyone, and read [Privacy and responsible use](#privacy-and-responsible-use) before running it.
 
@@ -249,7 +249,7 @@ Recall handles sensitive personal data, including face vectors, which some laws 
 
 ## Credits
 
-Designed and built by [Don Yuen](https://github.com/DonYuen231) with [Claude Code](https://claude.com/claude-code).
+Built by [Don Yuen](https://github.com/DonYuen231), Jo Zhu, Morrison Chang, and ET, with [Claude Code](https://claude.com/claude-code). See [team contributions](README.md#team-contributions) for each person's role.
 
 Built on [FastAPI](https://fastapi.tiangolo.com/), [InsightFace](https://github.com/deepinsight/insightface), [Vosk](https://alphacephei.com/vosk/), [Ktor](https://ktor.io/), and [Jetpack Compose](https://developer.android.com/compose).
 
